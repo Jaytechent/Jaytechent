@@ -3,7 +3,7 @@
 🚀 **Blockchain Developer | Full-Stack JavaScript Engineer | Backend Specialist**
 
 I build **secure, scalable, and user-centric applications** at the intersection of **Web3, backend systems, and modern web technologies**.  
-I turn complex problems into clean, reliable solutions — especially in Web3, fintech, and distributed systems.
+I turn complex problems into clean, reliable solutions,especially in Web3, fintech, and distributed systems.
 
 ---
 
